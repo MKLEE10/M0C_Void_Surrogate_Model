@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+scipy
+pyinstaller
+streamlit
+plotly
